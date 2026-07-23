@@ -1,0 +1,14 @@
+# LLaVA Mons Fuse — UI + inference dependencies
+# UI layer (required to launch the app)
+streamlit>=1.32
+Pillow>=10.0
+
+# Inference / training (optional for the UI; required for live demo & scripts)
+torch>=2.1
+transformers>=4.40
+datasets>=2.18
+trl>=0.8
+accelerate>=0.28
+sentencepiece>=0.2
+requests>=2.31
+modelscope>=1.14
